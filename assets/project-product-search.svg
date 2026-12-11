@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="252" viewBox="0 0 440 252" role="img" aria-label="Image Product Search: Snap a product, get its price. Reads product details from a photo, searches online and caches prices in MongoDB. Built with Java · MongoDB · REST.">
+<title>Image Product Search: Snap a product, get its price. Reads product details from a photo, searches online and caches prices in MongoDB. Built with Java · MongoDB · REST.</title>
+<style>
+  .s { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+  .m { font-family: 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace; }
+  .fu { animation: fu .9s cubic-bezier(.22,1,.36,1) both; }
+  .d1 { animation-delay: .08s; } .d2 { animation-delay: .18s; } .d3 { animation-delay: .28s; }
+  .d4 { animation-delay: .38s; } .d5 { animation-delay: .48s; } .d6 { animation-delay: .58s; }
+  .d7 { animation-delay: .68s; } .d8 { animation-delay: .78s; }
+  @keyframes fu { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .flow { stroke-dasharray: 5 6; animation: flow 1.1s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -11; } }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: .35; } }
+  .float { animation: float 5s ease-in-out infinite; }
+  @keyframes float { 50% { transform: translateY(-5px); } }
+  .grow { animation: grow 1s cubic-bezier(.22,1,.36,1) both; transform-box: fill-box; transform-origin: bottom; }
+  @keyframes grow { from { transform: scaleY(0); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><clipPath id="fr"><rect width="440" height="252" rx="18"/></clipPath><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e0e15"/><stop offset="1" stop-color="#09090e"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/></pattern><linearGradient id="stripe" x1="0" x2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".3" stop-color="#f472b6"/><stop offset=".55" stop-color="#ff6a1f"/><stop offset=".8" stop-color="#ffb224"/><stop offset="1" stop-color="#34d399"/></linearGradient><linearGradient id="hot" x1="0" x2="1"><stop offset="0" stop-color="#ff6a1f"/><stop offset="1" stop-color="#ffb224"/></linearGradient><radialGradient id="g0"><stop offset="0" stop-color="#34d399" stop-opacity="0.16"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient></defs>
+<g clip-path="url(#fr)"><rect width="440" height="252" fill="url(#bg)"/><rect width="440" height="252" fill="url(#grid)"/><circle cx="420" cy="10" r="200" fill="url(#g0)"/><rect x="28" y="28" width="154" height="24" rx="12" fill="#34d399"/><text class="m" x="41" y="44" font-size="10" fill="#14141c" font-weight="800" letter-spacing="1.5">TWO JAVA SERVICES</text><text class="s fu d1" x="28" y="100" font-size="29" fill="#f4f4f8" font-weight="800" letter-spacing="-0.6">Image Product Search</text><text class="s fu d2" x="28" y="132" font-size="14" fill="#a3a3b8">Snap a product, get its price. Reads product</text><text class="s fu d2" x="28" y="153" font-size="14" fill="#a3a3b8">details from a photo, searches online and caches</text><text class="s fu d2" x="28" y="174" font-size="14" fill="#a3a3b8">prices in MongoDB.</text><path d="M28 196H412" stroke="#ffffff" stroke-opacity=".08"/><text class="m" x="28" y="224" font-size="11.5" fill="#34d399" font-weight="600">Java · MongoDB · REST</text><text class="m" x="412" y="224" font-size="11" fill="#34d399" font-weight="800" text-anchor="end" letter-spacing="1.8">VIEW CODE ↗</text></g><rect x=".5" y=".5" width="439" height="251" rx="17.5" fill="none" stroke="#25253a"/>
+</svg>
