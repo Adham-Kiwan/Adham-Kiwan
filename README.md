@@ -21,7 +21,7 @@
   <a href="https://github.com/Adham-Kiwan/Wasalnaha"><img src="assets/project-wasalnaha.svg" width="49.5%" alt="Wasalnaha: an e-commerce REST API for products, stores and users, built with .NET 10, EF Core, PostgreSQL and JWT." /></a>
   <a href="https://github.com/Adham-Kiwan/Devdock"><img src="assets/project-devdock.svg" width="49.5%" alt="Devdock: a journal for developers to tag and search what they learn while coding, built with React, Node.js, MySQL and Redis." /></a>
   <a href="https://github.com/Adham-Kiwan/Java-image-based-online-search"><img src="assets/project-product-search.svg" width="49.5%" alt="Image Product Search: two Java services that read product details from a photo, search online and cache prices in MongoDB." /></a>
-  <a href="https://delta-xi-three.vercel.app"><img src="assets/project-delta-xi.svg" width="49.5%" alt="Delta XI: a marketing site for a physics and AI education brand, built with Next.js 16, TypeScript and Tailwind." /></a>
+  <a href="https://deltaxi.vercel.app"><img src="assets/project-delta-xi.svg" width="49.5%" alt="Delta XI: a marketing site for a physics and AI education brand, built with Next.js 16, TypeScript and Tailwind." /></a>
 </p>
 
 <img src="assets/activity.svg" width="100%" alt="GitHub activity over the last 12 months, refreshed daily." />
